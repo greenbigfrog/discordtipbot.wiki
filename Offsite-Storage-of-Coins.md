@@ -7,4 +7,6 @@ To reduce the risk of loss of coins in case of a breach of the VPS I've implemen
 - `bal` will check the difference between the coins you are storing yourself, and the coins you already sent back
 
 # Procedure
-**TODO**
+1. Bot Signals it's time to send coins off or on site in Admin Webhook Channel
+2. Bot Admin either sends coin to their offsite deposit address (`offsite address`) or withdraws coins from the bot (`offsite send`)
+3. Bot will signal either a success or will remind again after 10 minutes
