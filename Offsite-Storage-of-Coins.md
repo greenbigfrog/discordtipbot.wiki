@@ -2,9 +2,9 @@ To reduce the risk of loss of coins in case of a breach of the VPS I've implemen
 
 # Commands
 (All commands are prefixed with `offsite`)
-- `send` coins to your own wallet
-- `address` will give you an address where you can send the coins back to if necessary
-- `bal` will check the difference between the coins you are storing yourself, and the coins you already sent back
+- `send` coins to your own wallet (`offsite send [address] [amount]`)
+- `address` will give you an address where you can send the coins back to if necessary (`offsite address`)
+- `bal` will check the difference between the coins you are storing yourself, and the coins you already sent back (`offsite bal`)
 
 # Procedure
 1. Bot Signals it's time to send coins off or on site in Admin Webhook Channel
